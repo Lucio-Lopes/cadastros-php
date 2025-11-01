@@ -1,0 +1,133 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Helvetica, sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+    background-color: #0078d4;
+    align-items: center;
+    height: 5rem;
+    color: white;
+}
+
+header a{
+    color: white;
+    padding:0.5rem;
+    background-color: rgb(245, 26, 26);
+    border-radius: 6px;
+}
+
+main{
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+main table{
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    margin-top: 1rem;
+    width: 50rem;
+}
+
+thead {
+    background-color: #0078d4;
+    color: white;
+  }
+
+th, td {
+padding: 12px 16px;
+text-align: left;
+}
+
+main table tbody tr:nth-child(even) {
+background-color: #f2f2f2;
+}
+
+main table tbody tr:hover {
+background-color: #e1f0ff;
+transition: background-color 0.3s ease;
+}
+
+td a{
+    color: black;
+}
+
+th {
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+
+th:nth-child(3),
+td:nth-child(3) {
+    width: 5em;
+    text-align: center;
+}
+
+main table tbody tr td:nth-child(3){
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    width: 100%;
+}
+
+main table tbody tr td:nth-child(3) a{
+
+    background-color: white;
+    box-shadow:0px 1px 8px 0px #000000;
+    border-radius: 0.3rem;
+    padding: 5px;
+}
+
+#edit{
+
+    background-color: rgb(42, 42, 255);
+    color: white;
+}
+
+#del{
+
+    background-color: rgb(243, 59, 59);
+    color: white;
+}
+
+#pesquisa{
+
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+#pesquisa input{
+    height: 2.1rem;
+    width: 30%;
+    font-size: 11pt;
+    padding-left: 0.3rem;
+    outline: 0;
+    border: 1.5px solid black;
+}
+
+#btn-pesq{
+    padding: 0.6rem;
+    background-color: #0078d4;
+    color: white;
+    border: none;
+    border-top-right-radius:5px;
+    border-bottom-right-radius:5px;
+    cursor: pointer;
+}
